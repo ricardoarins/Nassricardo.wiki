@@ -6,9 +6,9 @@
 
 -[Cadastrar Aluno](Cadastrar-aluno)
 
--Cadastrar Responsável(Cadastrar-Responsável) 
+-Cadastrar Responsável (Cadastrar-Responsável) 
 
 -[Cadastrar Turma](Cadastrar-Turma)
 
-  ## Acadêmico
+  ## Acadêmico 
 -[Enturmar Aluno]
