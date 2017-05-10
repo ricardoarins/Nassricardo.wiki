@@ -9,13 +9,13 @@
 2. {Ator 2}
 
 ### PRÉ-CONDIÇÕES
-1. {Pré Condição 1}
-2. {Pré Condição 2}
+1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
+2. Ter Executado [Cadastrar Disciplina]{Cadastrar-Disciplina}
 
 ### FLUXO-PRINCIPAL
 1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+2. [Passo 2}
+3. [Passo 3]
 
 ### FLUXOS ALTERNATIVOS
 Alternativo ao passo 1-{Passo 1}**
