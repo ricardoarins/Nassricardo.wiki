@@ -1,8 +1,5 @@
-** ### NOME
-{Nome do caso de uso}
-
  ### DESCRIÇÃO 
-{Descrição do caso de uso}
+Efetuar Cadastro de Turma
 
 ### ATORES
 1. {Ator 1} 
