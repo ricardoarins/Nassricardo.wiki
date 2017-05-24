@@ -20,22 +20,15 @@ Secretaria
 
 ### FLUXOS ALTERNATIVOS
 Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário não preencheu campo obrigatório
+2. Valida RN1
+3. Mensagem "Preencher campos Obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Entidade 1)**
 1. Ano da turma
-2. 
-3. {Campo 3}
+2. Nome da turma
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. R2 - 
-3. {Regra 3} 
+2. R2 - Valida Campos Obrigatórios
