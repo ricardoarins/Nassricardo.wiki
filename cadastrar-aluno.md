@@ -30,5 +30,4 @@ Alternativa ao passo 5.
 8. Telefone
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome do Aluno (Tamanho, Não duplicado)
-2. Valida Campos Obrigatórios
+1. Valida Campos Obrigatórios
