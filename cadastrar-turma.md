@@ -2,8 +2,7 @@
 Efetuar Cadastro de Turma
 
 ### ATORES
-1. {Ator 1} 
-2. {Ator 2}
+Secretaria
 
 ### PRÉ-CONDIÇÕES
 1. Ter Executado [Cadastrar Curso]{Cadastrar-Curso}
@@ -32,11 +31,11 @@ Alternativo ao passo 3-{Passo 3}**
 
 ### ESTRUTURA DE DADOS
 **(Entidade 1)**
-1. {Campo 1}
-2. {Campo 2}
+1. Ano da turma
+2. 
 3. {Campo 3}
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. {Regra 2}
+2. R2 - 
 3. {Regra 3} 
