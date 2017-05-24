@@ -25,6 +25,5 @@ Alternativo ao passo 1-{Passo 1}**
 1. Nome da disciplina
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da Disciplina (Tamanho, Não duplicado)
-2. Valida Campos Obrigatórios
+1. Valida Campos Obrigatórios
  
