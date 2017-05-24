@@ -30,5 +30,4 @@ Alternativo ao passo 1-{Passo 1}**
 2. Nome da turma
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome da turma (Tamanho, Não duplicado)
-2. R2 - Valida Campos Obrigatórios
+1. Valida Campos Obrigatórios
