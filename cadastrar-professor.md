@@ -25,7 +25,7 @@ Alternativo ao passo 1-{Passo 1}**
 3. Mensagem "Preencher campos Obrigatórios"
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
+**(Professor)**
 1. Nome Professor
 2. CPF
 3. RG
