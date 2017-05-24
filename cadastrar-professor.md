@@ -35,5 +35,5 @@ Alternativo ao passo 1-{Passo 1}**
 7. Disciplina
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida Nome do Professor (Tamanho, Não duplicado)
-2. R2 - Valida Campos Obrigatórios
+1. R1 - Valida Campos Obrigatórios
+ 
