@@ -25,9 +25,8 @@ Alternativa ao passo 5.
 3. Sexo
 4. CPF
 5. RG
-6. Aluno pelo qual é responsável
-7. Endereço
-8. Telefone
+6. Endereço
+7. Telefone
 
 ### REGRAS-DE-NEGOCIO
 1. Valida Campos Obrigatórios
