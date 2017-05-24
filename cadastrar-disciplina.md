@@ -21,7 +21,7 @@ Alternativo ao passo 1-{Passo 1}**
 3. Exibir Mensagem "Preencher campos Obrigatórios"
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
+**(Disciplina**
 1. Nome da disciplina
 
 ### REGRAS-DE-NEGOCIO
