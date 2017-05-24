@@ -26,8 +26,13 @@ Alternativa ao passo 5.
 ### ESTRUTURA DE DADOS
 **(Aluno)**
 1. Nome
-2. Aluno pelo qual é responsável
-3. Endereço
-4. Telefone
+3. Sexo
+4. CPF
+5. RG
+6. Aluno pelo qual é responsável
+7. Endereço
+8. Telefone
 
 ### REGRAS-DE-NEGOCIO
+1. R1 - Valida Nome do Aluno (Tamanho, Não duplicado)
+2. Valida Campos Obrigatórios
