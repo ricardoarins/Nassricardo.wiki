@@ -5,8 +5,8 @@ Efetuar Cadastro de Professor
 Secretaria
 
 ### PRÉ-CONDIÇÕES
-1. Ter Executado [Cadastrar Turma]{Cadastrar-Turma}
-2. Ter Executado [Cadastrar Disciplina]{Cadastrar-Disciplina}
+1. [Cadastrar Turma]{Cadastrar-Turma}
+2. [Cadastrar Disciplina]{Cadastrar-Disciplina}
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro de Professor"
@@ -33,6 +33,7 @@ Alternativo ao passo 1-{Passo 1}**
 5. Telefone
 6. Email
 7. Disciplina
+
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome do Professor (Tamanho, Não duplicado)
 2. R2 - Valida Campos Obrigatórios
