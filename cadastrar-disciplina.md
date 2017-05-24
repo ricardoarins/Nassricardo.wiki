@@ -16,22 +16,15 @@ Efetuar Cadastro de Disciplinas
 
 ### FLUXOS ALTERNATIVOS
 Alternativo ao passo 1-{Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-Alternativo ao passo 3-{Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Usuário não preencheu campo obrigatório
+2. Valida RN1
+3. Exibir Mensagem "Preencher campos Obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Entidade 1)**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+1. Nome da disciplina
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida Nome da Disciplina (Tamanho, Não duplicado)
-2. {Regra 2}
-3. {Regra 3} 
+2. Valida Campos Obrigatórios
+ 
