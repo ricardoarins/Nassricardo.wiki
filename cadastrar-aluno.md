@@ -10,13 +10,12 @@ Efetuar cadastro do Aluno sistema
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
-2. Sistema mostra consulta dos Alunos
-3. Usuário clica na tecla "Cadastrar"
-4. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
-5. Usuário Preenche as informações
-6. Usuário Clica no botão "Salvar"
-7. Sistema valida as regras de negocio
-8. Sistema exibe mensagem "Salva com sucesso"
+2. Usuário clica na tecla "Cadastrar"
+3. Usuário Abre a tela de cadastro (Conforme protótipo anexo)
+4. Usuário Preenche as informações
+5. Usuário Clica no botão "Salvar"
+6. Sistema valida as regras de negocio
+7. Sistema exibe mensagem "Salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 5.
@@ -25,7 +24,7 @@ Alternativa ao passo 5.
 3. Mensagem "Deve preencher os campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
-**(Responsável)**
+**(Aluno)**
 1. Nome
 2. Aluno pelo qual é responsável
 3. Endereço
