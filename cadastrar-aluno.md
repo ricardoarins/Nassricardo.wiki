@@ -4,10 +4,6 @@ Efetuar cadastro do Aluno sistema
 ### ATORES
 1. Secretária 
 
-
-### PRÉ-CONDIÇÕES
-1. [Cadastrar Turma](Cadastrar-Turma)
-
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Cadastro do Aluno"
 2. Usuário clica na tecla "Cadastrar"
