@@ -1,0 +1,42 @@
+ ### DESCRIÇÃO 
+Efetuar enturmação de Alunos em turmas disponíveis 
+
+### ATORES
+1. Secretária
+
+### PRÉ - CONDIÇÕES 
+1. Ter Executado [Cadastrar Aluno] (Cadastrar-Aluno)
+2. Ter Executado [Cadastrar Turma] (Cadastrar Turma)
+
+### FLUXO-PRINCIPAL
+1. Acessar o Link "Enturmar Aluno"
+2. Sistema Mostra a Listagem de Turmas do ano letivo atual (Conforme protótipo anexo)
+3. Usuário Seleciona turma
+4. Sistema exibe alunos já enturmados na turma selecionada
+5. Usuário seleciona pesquisa de alunos
+6. Sistema mostra alunos que podem ser colocados na turma
+7. Usuário Seleciona aluno(s) a serem enturmados
+8. Usuário clica em enturmar
+9. Sistema atualiza listagem de alunos na turma
+10. Usuário finaliza a enturmação 
+11. Sistema atualiza listagem de turmas com contadores 
+
+### FLUXOS ALTERNATIVOS
+Alternativa ao passo 5.
+1. Usuário não preencheu os campos obrigatórios
+2. Valida RN1
+3. Mensagem "Deve preencher os campos obrigatórios"
+
+### ESTRUTURA DE DADOS
+**(Aluno)**
+1. Nome
+3. Sexo
+4. CPF
+5. RG
+6. Endereço
+7. Telefone
+
+### REGRAS-DE-NEGOCIO
+1. RN1 - Validar numero maximo de alunos por turma
+2. RN2 - Não permitir a ennturmação de aluno com pendencia na biblioteca 
+3. RN3 - Não permitir enturmação de aluno com pendencia financeira 
