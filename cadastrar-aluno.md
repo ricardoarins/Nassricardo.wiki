@@ -1,5 +1,5 @@
  ### DESCRIÇÃO 
-Efetuar cadastro do Aluno sistema
+Efetuar Cadastro de Aluno
 
 ### ATORES
 1. Secretária 
