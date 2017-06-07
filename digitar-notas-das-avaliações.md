@@ -25,7 +25,7 @@ Efetuar Registro de Notas de Alunos
 13. Sistema atualiza listagem de turmas com contadores 
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 5.
+Alternativa ao passo 12.
 1. Usuário não preencheu os campos obrigatórios
 2. Valida RN1
 3. Mensagem "Deve preencher os campos obrigatórios"
