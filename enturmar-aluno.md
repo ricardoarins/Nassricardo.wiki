@@ -17,10 +17,12 @@ Efetuar enturmação de Alunos em turmas disponíveis
 5. Usuário seleciona pesquisa de alunos
 6. Sistema mostra alunos que podem ser colocados na turma
 7. Usuário Seleciona aluno(s) a serem enturmados
-8. Usuário clica em enturmar
-9. Sistema atualiza listagem de alunos na turma
-10. Usuário finaliza a enturmação 
-11. Sistema atualiza listagem de turmas com contadores 
+8. Usuário clica em "Enturmar Aluno"
+9. Usuário clica em "Escolher Turma para Enturmar"
+10. Usuário Escolhe Data e Horário da Enturmação
+11. Sistema atualiza listagem de alunos na turma
+12. Usuário finaliza a enturmação 
+13. Sistema atualiza listagem de turmas com contadores 
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 5.
