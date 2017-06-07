@@ -15,8 +15,8 @@ Efetuar Registro de Notas de Alunos
 3. Usuário Seleciona turma
 4. Sistema exibe alunos já enturmados na turma selecionada
 5. Usuário seleciona pesquisa de alunos
-6. Sistema mostra alunos que podem ser colocados na turma
-7. Usuário Seleciona aluno(s) a ser(em) para Digitar Nota
+6. Sistema mostra alunos para cadastramento das notas
+7. Usuário Seleciona aluno(s) para Digitar Nota
 8. Usuário clica em "Escolher Disciplina para Cadastrar"
 9. Usuário clica em "Digitar Nota Aluno"
 10. Usuário Escolhe Data e Horário do Cadastro de Notas
