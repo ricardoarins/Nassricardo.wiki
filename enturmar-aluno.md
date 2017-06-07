@@ -7,6 +7,7 @@ Efetuar enturmação de Alunos em turmas disponíveis
 ### PRÉ - CONDIÇÕES 
 1. Ter Executado [Cadastrar Aluno] (Cadastrar-Aluno)
 2. Ter Executado [Cadastrar Turma] (Cadastrar Turma)
+3. Ter Executado [Cadastrar Responsável] (Cadastrar Responsável)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Enturmar Aluno"
@@ -29,14 +30,12 @@ Alternativa ao passo 5.
 
 ### ESTRUTURA DE DADOS
 **(Aluno)**
-1. Nome
-3. Sexo
-4. CPF
-5. RG
-6. Endereço
-7. Telefone
+1. Aluno
+2. Turma
+3. Data e Hora
+4. Usuário
 
 ### REGRAS-DE-NEGOCIO
-1. RN1 - Validar numero maximo de alunos por turma
-2. RN2 - Não permitir a ennturmação de aluno com pendencia na biblioteca 
+1. RN1 - Validar numero máximo de alunos por turma
+2. RN2 - Não permitir a enturmação de aluno com pendencia na biblioteca 
 3. RN3 - Não permitir enturmação de aluno com pendencia financeira 
