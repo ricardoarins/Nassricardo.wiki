@@ -18,7 +18,7 @@ Efetuar enturmação de Alunos em turmas disponíveis
 6. Sistema mostra alunos que podem ser colocados na turma
 7. Usuário Seleciona aluno(s) a ser(em) Transferidos
 8. Usuário clica em "Transferir Aluno"
-9. Usuário clica em "Escolher Turma para agendamento"
+9. Usuário clica em "Escolher Turma para transferencia"
 10. Usuário Escolhe Dia e Horário da Transferência 
 11. Sistema atualiza listagem de alunos na turma
 12. Usuário finaliza a Transferência 
