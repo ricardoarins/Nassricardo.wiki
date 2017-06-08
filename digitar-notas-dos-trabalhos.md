@@ -19,13 +19,12 @@ Efetuar Registro de Notas de trabalhos de Alunos
 7. Usuário Seleciona aluno(s) para Digitar Nota
 8. Usuário clica em "Escolher Disciplina"
 9. Usuário clica em "Digitar Nota Aluno"
-10. Usuário Escolhe Data e Horário do Cadastro de Notas
-11. Sistema atualiza listagem de alunos na turma
-12. Usuário finaliza o Cadastro de Notas
-13. Sistema atualiza listagem de turmas com contadores 
+10. Sistema atualiza listagem de alunos na turma
+11. Usuário finaliza o Cadastro de Notas
+12. Sistema atualiza listagem de turmas com contadores 
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 12.
+Alternativa ao passo 11.
 1. Usuário não preencheu os campos obrigatórios
 2. Valida RN1
 3. Mensagem "Deve preencher os campos obrigatórios"
@@ -35,8 +34,7 @@ Alternativa ao passo 12.
 1. Aluno
 2. Turma
 3. Disciplina
-4. Data e Hora
-5. Usuário
+4. Notas
 
 ### REGRAS-DE-NEGOCIO
-1. RN1 - Validar numero máximo de alunos por turma 
+1. RN1 - Validar Campos Obrigatórios a serem preenchidos 
