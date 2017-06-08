@@ -35,7 +35,7 @@ Alternativa ao passo 11.
 6. Sistema exibe mensagem "Horário já preenchido"
 
 ### ESTRUTURA DE DADOS
-**(Aluno)**
+**(Transferir Aluno)**
 1. Aluno
 2. Turma
 
