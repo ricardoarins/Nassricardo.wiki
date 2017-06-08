@@ -3,11 +3,11 @@ Efetuar enturmação de Alunos em turmas disponíveis
 
 ### ATORES
 1. Secretária
+2. Coordenador
 
 ### PRÉ - CONDIÇÕES 
 1. Ter Executado [Cadastrar Aluno] (Cadastrar-Aluno)
 2. Ter Executado [Cadastrar Turma] (Cadastrar Turma)
-3. Ter Executado [Cadastrar Responsável] (Cadastrar Responsável)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Enturmar Aluno"
@@ -28,7 +28,9 @@ Efetuar enturmação de Alunos em turmas disponíveis
 Alternativa ao passo 12.
 1. Usuário não preencheu os campos obrigatórios
 2. Valida RN1
-3. Mensagem "Deve preencher os campos obrigatórios"
+3. Valida RN2
+4. Valida RN3
+5. Mensagem "Deve preencher os campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
 **(Aluno)**
