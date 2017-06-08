@@ -33,7 +33,7 @@ Alternativa ao passo 12.
 5. Mensagem "Deve preencher os campos obrigatórios"
 
 ### ESTRUTURA DE DADOS
-**(Aluno)**
+**(Enturmar Aluno)**
 1. Aluno
 2. Turma
 3. Data e Hora
